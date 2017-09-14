@@ -4,7 +4,9 @@ We are collecting relevant research material and parts of the proposal for furth
 
 ## GAN models
   * [[Introductory material for GANs]]
+  * [[Probabilistic Network InfoGAN|ProNetInfoGAN]]
   * [[About the SynerGAN architecture]]
+
 
 ## PLN information
   * [[Relevant introduction material for PLN]]
