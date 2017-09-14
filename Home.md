@@ -12,5 +12,6 @@ We are collecting relevant research material and parts of the proposal for furth
   * [[Relevant introduction material for PLN]]
 
 ## Additional information
+  * [[Motivation of Semantic Vision]]
   * [[Composition of SynerGAN]]
   * [[Potential Extensions]]
