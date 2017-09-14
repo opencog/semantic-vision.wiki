@@ -1,4 +1,4 @@
-![Diagram](https://github.com/elggem/SynerGAN/blob/master/figures/synergan.png)
+![Diagram](https://github.com/opencog/semantic-vision/blob/master/figures/synergan.png)
 
 
 [[ProNetInfoGAN]] involves a potentially quite generally structured set of latent variables. However, to make this work with a set of latent variables that has a complex structure, one needs a probabilistic inference method that plays nicely with this structure.  This is where the "neural-symbolic" aspect of the approach described here comes in. We propose to use symbolic methods for probabilistic logic and pattern mining to deal with the complex structure of latent variables. And we propose to do this in a way that fits naturally into the game underlying the InfoGAN architecture.
