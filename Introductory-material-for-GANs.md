@@ -1,5 +1,3 @@
-# Introductory material for GANs
-
 Wiseodd implementations
   * http://wiseodd.github.io
   * http://wiseodd.github.io/techblog/2016/09/17/gan-tensorflow/
