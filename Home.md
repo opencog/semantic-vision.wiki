@@ -2,13 +2,13 @@
 
 We are collecting relevant research material and parts of the proposal for further refinement here. Any improvements/additions and modifications are welcome and encouraged!
 
-# GAN models
+## GAN models
   * [[Introductory material for GANs|gan_intro]]
   * [[About the SynerGAN architecture|synergan]]
 
-# PLN information
+## PLN information
   * [[Relevant introduction material for PLN|pln_intro]]
 
-# Additional information
+## Additional information
   * [[Composition of SynerGAN|composition]]
   * [[Potential Extensions|extensions]]
