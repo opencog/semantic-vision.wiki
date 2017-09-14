@@ -8,7 +8,7 @@ The next step is combining these nodes with probabilistic logic networks and fre
 
 SynerGAN models can not only be applied to images, but also to video. This concerns the neural network part of the GAN nodes themselves, as well as the probabilistic logic part of the system. 
 
-## Compositional SynerGAN
+Milestone 3: Compositional SynerGAN
 Finally, a composition of SynerGAN modules can be used on many different kinds of complex input data. For evaluating and relating it to existing methods we propose to consider full scene visual parsing and use datasets for image segmentation such as Coco. These include many complex visual scenes with labels for the objects contained within. There is many ways to visualize full scenes parsed with a network of SynerGAN modules and this should provide interesting insights for experimentation as well.
 
 For this, the clustering of image regions has to be implemented and tuned. This clustering algorithm needs to perform descent clustering for the first steps of the iteration, and needs to take into consideration the outputs of the first trained models to iteratively refine clusters. This needs to be implemented to work within one framework with the components of SynerGAN nodes.
