@@ -3,7 +3,7 @@
 We are collecting relevant research material and parts of the proposal for further refinement here. Any improvements/additions and modifications are welcome and encouraged!
 
 ## GAN models
-  * [[Introductory material for GANs|gan_intro]]
+  * [[Introductory material for GANs]]
   * [[About the SynerGAN architecture|synergan]]
 
 ## PLN information
